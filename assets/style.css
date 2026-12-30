@@ -167,6 +167,7 @@ h1 strong { display: block; font-family: "Inter", "Segoe UI", sans-serif; font-s
 .job { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 9fr); gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem); padding: clamp(1.4rem, 3vw, 2.25rem); }
 .job-current { border-color: #4fb43f; background: linear-gradient(120deg, #16672e, var(--panel) 55%, var(--panel-deep)); }
 .job-head h3 { margin-top: .4rem; }
+.split .ticks + h4 { margin-top: 1.5rem; }
 .job-body > .shots { margin-top: 1.5rem; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 2.5rem; }
 .split h4 { margin-bottom: .9rem; }
