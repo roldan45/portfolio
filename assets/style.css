@@ -136,6 +136,13 @@ h1 strong { display: block; font-family: "Inter", "Segoe UI", sans-serif; font-s
 .service .bright { stroke: var(--accent-light); }
 .service p, .process p { margin-top: .6rem; color: #d8e3d7; }
 .process-title { margin-block: 3.25rem 1.5rem; text-align: center; font-size: 1.5rem; }
+.modules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.module-group { padding: 1.6rem 1.6rem 1.75rem; }
+.module-group dl { display: grid; gap: 1.1rem; margin: 1.15rem 0 0; }
+.module-group dt { color: var(--accent-light); font-weight: 600; }
+.module-group dd { margin: .25rem 0 0; color: #d8e3d7; }
+.modules-note { max-width: 40rem; margin: 1.75rem auto 0; color: var(--muted); text-align: center; text-wrap: balance; }
+
 .process .card { overflow: hidden; padding: 1.25rem 1.6rem 1.75rem; }
 .process h4 { font-size: 1.25rem; }
 .numeral { display: block; margin: 0 0 1rem -2.6rem; font-size: 8rem; font-weight: 800; line-height: 1; letter-spacing: -.04em; background: linear-gradient(180deg, #1c7a2a, #5dd62c); background-clip: text; -webkit-background-clip: text; color: transparent; }
@@ -237,7 +244,7 @@ h1 strong { display: block; font-family: "Inter", "Segoe UI", sans-serif; font-s
   .actions { justify-content: center; }
   .hero-figure { width: min(100%, 34rem); margin-inline: auto; }
   .hero::before { background: radial-gradient(40rem 36rem at 50% 72%, #177734 0%, #0f3e1d 45%, transparent 74%); }
-  .certs, .services { grid-template-columns: minmax(0, 1fr); }
+  .certs, .services, .modules { grid-template-columns: minmax(0, 1fr); }
   .service svg { max-width: 20rem; }
   .profile-photo { max-width: 22rem; }
 }

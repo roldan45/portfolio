@@ -39,7 +39,7 @@
       <div class="wrap hero-grid">
         <div class="hero-text">
           <h1>Hi! I’m Harold Jamisola, building <strong>Odoo and Laravel systems.</strong></h1>
-          <p>Junior full stack developer and business analyst. I turn business requirements into ERP solutions that people can use every day.</p>
+          <p>Junior full stack developer, business analyst and technical lead on two Odoo client projects. I turn business requirements into ERP solutions that people can use every day.</p>
           <div class="actions">
             <a class="button" href="#contact">Let’s connect</a>
             <a class="button button-quiet" href="#projects">See my work</a>
@@ -49,7 +49,7 @@
           <div class="orb"><img src="assets/img/portrait-cutout.webp" width="712" height="912" alt="Harold Jamisola in a dark suit and tie"></div>
           <ul class="hero-facts">
             <li class="glass"><strong>4</strong> Odoo versions used</li>
-            <li class="glass"><strong>10</strong> Odoo modules</li>
+            <li class="glass"><strong>22</strong> Custom Odoo modules</li>
             <li class="glass"><strong>4</strong> Projects to explore</li>
             <li class="glass"><strong>BSCS</strong> Graduate, 2023</li>
           </ul>
@@ -206,6 +206,64 @@
       </div>
     </section>
 
+    <section class="section wrap" id="modules">
+      <div class="section-head">
+        <h2>Custom Odoo modules</h2>
+        <p>I’m the technical lead on two client projects at Innovato, where I built 22 custom modules. Here is what they do.</p>
+      </div>
+      <div class="modules">
+        <article class="card module-group">
+          <h3>Financial reports</h3>
+          <dl>
+            <div><dt>Aged receivable and payable</dt><dd>Delivery receipt, invoice and document numbers, payment terms and customer tags, shown in the report itself.</dd></div>
+            <div><dt>Partner, customer and vendor ledgers</dt><dd>Opening, running and closing balances, with reference numbers and filters.</dd></div>
+            <div><dt>General ledger</dt><dd>Extra columns, grouping by cost center or tag, and side-by-side company comparison.</dd></div>
+            <div><dt>Statements by date range</dt><dd>A pop-up that asks for the period before printing a contact’s records to PDF or Excel.</dd></div>
+          </dl>
+        </article>
+        <article class="card module-group">
+          <h3>Payments</h3>
+          <dl>
+            <div><dt>Payment deductions</dt><dd>Several deductions in one payment, such as discounts, rebates and freight, each posted to its own account.</dd></div>
+            <div><dt>Withholding tax</dt><dd>Computes the tax, lowers the net payment and posts the withheld amount.</dd></div>
+            <div><dt>Write-offs and adjustments</dt><dd>Records bank fees, early payment discounts and rounding differences while registering a payment.</dd></div>
+            <div><dt>Invoice link kept on reset</dt><dd>A payment reset to draft for correction reconnects to its original invoices when posted again.</dd></div>
+          </dl>
+        </article>
+        <article class="card module-group">
+          <h3>Matching and checking</h3>
+          <dl>
+            <div><dt>Quantity matching</dt><dd>Compares billed quantities with what was delivered or received, then flags each document as matched, unmatched, adjusted or pending delivery.</dd></div>
+            <div><dt>Payment matching</dt><dd>Badges and filters that show which payments are unmatched or partly matched, and how much is left to apply.</dd></div>
+          </dl>
+        </article>
+        <article class="card module-group">
+          <h3>Sales and purchasing</h3>
+          <dl>
+            <div><dt>Default tax per pricelist</dt><dd>Order lines take the right sales tax from the pricelist, through to the invoice.</dd></div>
+            <div><dt>Last purchase price</dt><dd>Shows the latest supplier cost beside the selling price, so sales staff can check the margin.</dd></div>
+            <div><dt>Shared reference numbers</dt><dd>Reference fields on orders, invoices and bills that can be searched, printed and used in reports.</dd></div>
+          </dl>
+        </article>
+        <article class="card module-group">
+          <h3>Inventory</h3>
+          <dl>
+            <div><dt>Lot selection on sales orders</dt><dd>Staff pick a lot or serial number with its expiry date, and it follows the item to delivery and invoice.</dd></div>
+            <div><dt>Forecast refresh</dt><dd>Recalculates forecasted stock after stock moves and confirmed orders, and updates the screen without a reload.</dd></div>
+          </dl>
+        </article>
+        <article class="card module-group">
+          <h3>Administration</h3>
+          <dl>
+            <div><dt>Menus per user</dt><dd>Hides chosen menu items for each user without changing their access rights.</dd></div>
+            <div><dt>Single company access</dt><dd>Record rules that keep each company’s data separate in a shared database.</dd></div>
+            <div><dt>Database cleanup</dt><dd>Finds orphaned and test records in Odoo 18, with a preview before anything is deleted.</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="modules-note">Much of this is work that Odoo Studio can’t do. It meant extending Odoo’s Python report engine, payment wizard and record rules.</p>
+    </section>
+
     <section class="section wrap" id="services">
       <div class="section-head">
         <h2>What I do</h2>
@@ -281,8 +339,9 @@
               <div>
                 <h4>Odoo development and business analysis</h4>
                 <ul class="ticks">
+                  <li>Technical lead on two client projects</li>
                   <li>Gather requirements and analyze business processes for Odoo 18, 19 and 20 projects</li>
-                  <li>Develop and customize modules</li>
+                  <li>Built <a href="#modules">22 custom modules</a> for those clients, covering accounting, sales, purchasing and inventory</li>
                   <li>Build API integrations and automate workflows</li>
                   <li>Optimize systems and provide technical support</li>
                   <li>Work with stakeholders to improve operational efficiency</li>
