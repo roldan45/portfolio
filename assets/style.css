@@ -29,7 +29,7 @@ body {
   font: 400 1.0625rem/1.7 "Plus Jakarta Sans", "Segoe UI", sans-serif;
 }
 
-img { display: block; max-width: 100%; height: auto; }
+img, video { display: block; max-width: 100%; height: auto; }
 a { color: var(--green-bright); text-underline-offset: .25em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--green-bright); outline-offset: 3px; border-radius: 4px; }
@@ -93,11 +93,12 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 600; }
 
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.25rem 1rem; }
-.shots a { display: block; color: var(--muted); text-decoration: none; }
+.shots a { position: relative; display: block; color: var(--muted); text-decoration: none; }
 .shots img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 10px; transition: border-color .2s; }
 .shots a:hover { color: var(--text); }
 .shots a:hover img, .project-image:hover img, .grad-photo:hover img, .cert a:hover img { border-color: var(--green); }
 .shot-caption { display: block; margin-top: .5rem; font-size: .9375rem; line-height: 1.45; }
+.play { position: absolute; top: .5rem; left: .5rem; padding: .1rem .6rem; border-radius: 99px; background: var(--green); color: #06140b; font-size: .8125rem; font-weight: 700; }
 
 /* About */
 .about-grid { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); gap: 2.5rem clamp(2rem, 5vw, 4.5rem); align-items: start; }
@@ -113,7 +114,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .job { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 9fr); gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem); padding: clamp(1.4rem, 3vw, 2.25rem); }
 .job-current { border-color: #3f8a3a; background: linear-gradient(120deg, #15381f, var(--panel) 60%); }
 .job-head h3 { margin-top: .4rem; }
-.job-body > .shots { margin-top: 1.5rem; }
+.job-body > .shots { margin-top: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 2.5rem; }
 .split h4 { margin-bottom: .9rem; }
 .job-with-photo { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; gap: 1.5rem 2rem; align-items: start; }
@@ -166,7 +167,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
 .viewer { width: min(100vw - 2rem, 72rem); max-width: none; max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--text); }
 .viewer::backdrop { background: rgb(2 8 5 / .88); }
 .viewer-stage { display: grid; place-items: center; }
-.viewer-stage img { width: auto; max-height: calc(100dvh - 9rem); }
+.viewer-stage img, .viewer-stage video { width: auto; max-height: calc(100dvh - 9rem); }
 .viewer-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding: .9rem 1.25rem; }
 .viewer-controls { display: flex; gap: .5rem; }
 .viewer button, .menu-button { padding: .5rem .95rem; border: 1px solid #3f7a55; border-radius: 8px; background: transparent; color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
@@ -189,7 +190,7 @@ h4 { font-size: 1.0625rem; font-weight: 700; }
   .hero-grid, .split, .project-pair, .education-grid, .job-with-photo { grid-template-columns: minmax(0, 1fr); }
   .portrait { grid-row: 1; width: min(100%, 15rem); }
   .grad-photo { max-width: 15rem; }
-  .shots, .project-wide > .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shots, .job-body > .shots, .project-wide > .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .job-with-photo > .shots { max-width: 14rem; }
   .tech li { font-size: .9375rem; padding: .45rem .8rem .45rem .55rem; }
   .tech img { width: 24px; height: 24px; }
