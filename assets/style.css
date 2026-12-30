@@ -271,3 +271,89 @@ h1 strong { display: block; font-family: "Inter", "Segoe UI", sans-serif; font-s
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Motion. Everything here is skipped when the device asks for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Intro, played once on load */
+  .hero-text > *, .stack h2 { animation: rise .8s cubic-bezier(.2, .7, .2, 1) backwards; }
+  h1 strong { animation: rise .8s .2s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero-text p { animation-delay: .35s; }
+  .hero-text .actions { animation-delay: .5s; }
+  .orb::before { animation: grow .9s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .orb img { animation: portrait 1s .2s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero-facts li { animation: pop .6s cubic-bezier(.3, 1.5, .5, 1) backwards, float 6s 2s ease-in-out infinite; }
+  .hero-facts li:nth-child(1) { animation-delay: .7s, 2s; }
+  .hero-facts li:nth-child(2) { animation-delay: .85s, 3.1s; }
+  .hero-facts li:nth-child(3) { animation-delay: 1s, 3.8s; }
+  .hero-facts li:nth-child(4) { animation-delay: 1.15s, 2.6s; }
+  .stack h2 { animation-delay: .8s; }
+  .stack .tech li { animation: pop .5s calc(.9s + var(--i, 0) * 70ms) cubic-bezier(.3, 1.5, .5, 1) backwards; }
+
+  /* Background light */
+  .hero::before { animation: breathe 9s ease-in-out infinite alternate; }
+  .banner::before { animation: drift 12s ease-in-out infinite alternate; }
+  .banner::after { animation: drift 15s ease-in-out infinite alternate-reverse; }
+
+  /* Sections appear while scrolling. main.js adds .reveal, then removes it when done. */
+  .reveal { opacity: 0; translate: 0 2.25rem; }
+  .reveal.is-in { opacity: 1; translate: none; transition: opacity .7s ease-out, translate .7s cubic-bezier(.2, .7, .2, 1); transition-delay: calc(var(--i, 0) * 90ms); }
+  .reveal .tech li, .reveal .tags li { opacity: 0; }
+  .reveal.is-in .tech li, .reveal.is-in .tags li { opacity: 1; animation: pop .45s calc(.25s + var(--i, 0) * 45ms) cubic-bezier(.3, 1.5, .5, 1) backwards; }
+  .reveal .numeral { translate: -6rem 0; }
+  .reveal.is-in .numeral { translate: none; transition: translate .9s calc(.15s + var(--i, 0) * 90ms) cubic-bezier(.2, .7, .2, 1); }
+
+  /* The line drawings draw themselves */
+  .reveal svg > * { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .reveal.is-in svg > * { stroke-dashoffset: 0; transition: stroke-dashoffset .9s calc(.3s + var(--n, 0) * 90ms) ease-in-out; }
+
+  /* Reactions to the pointer, menu and viewer */
+  .button, .menu-button, .site-nav a, .social a, .links a, .viewer button { transition: background-color .2s, color .2s, scale .2s, box-shadow .2s; }
+  .button:hover { scale: 1.04; box-shadow: 0 .4rem 1.6rem rgb(93 214 44 / .28); }
+  .button-quiet:hover { box-shadow: none; }
+  .button:active { scale: .97; }
+  .social a:hover { scale: 1.1; }
+  .shots img, .project-image img, .grad-photo img, .cert img { transition: scale .35s cubic-bezier(.2, .7, .2, 1), border-color .2s; }
+  .shots a:hover img, .grad-photo:hover img, .cert a:hover img { scale: 1.04; }
+  .project-image img { transform-origin: 50% 100%; }
+  .project-image:hover img { scale: 1.03; }
+  .tech li { transition: border-color .2s; }
+  .tech img { transition: rotate .4s cubic-bezier(.3, 1.5, .5, 1), scale .4s cubic-bezier(.3, 1.5, .5, 1); }
+  .tech li:hover { border-color: var(--accent); }
+  .tech li:hover img { rotate: -10deg; scale: 1.12; }
+  .js .site-nav.is-open { animation: drop .25s ease-out; }
+  .viewer[open] { animation: zoom .25s ease-out; }
+  .viewer[open]::backdrop { animation: fade .25s ease-out; }
+
+  /* Reading progress along the top edge, where the browser supports it */
+  @supports (animation-timeline: scroll()) {
+    body::before { content: ""; position: fixed; inset: 0 0 auto; z-index: 11; height: 3px; background: linear-gradient(90deg, #2f9f2a, var(--accent-light)); transform-origin: 0 50%; animation: progress linear both; animation-timeline: scroll(root); }
+  }
+}
+
+/* The menu marks the section being read */
+.site-nav a:not(.button) { position: relative; }
+.site-nav a:not(.button)::after { content: ""; position: absolute; inset: auto .85rem .2rem; height: 2px; border-radius: 2px; background: var(--accent); scale: 0 1; transition: scale .3s; }
+.site-nav a[aria-current]::after { scale: 1 1; }
+
+/* A soft light follows the mouse across the cards */
+@media (hover: hover) {
+  .card, .job, .panel, .cert { position: relative; }
+  .card::after, .job::after, .panel::after, .cert::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(22rem circle at var(--mx, 50%) var(--my, 50%), rgb(123 234 74 / .13), transparent 70%); opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .card:hover::after, .job:hover::after, .panel:hover::after, .cert:hover::after { opacity: 1; }
+}
+
+@media print {
+  .reveal, .reveal .tech li, .reveal .tags li { opacity: 1; translate: none; }
+}
+
+@keyframes rise { from { opacity: 0; translate: 0 1.75rem; } }
+@keyframes grow { from { opacity: 0; scale: .6; } }
+@keyframes portrait { from { opacity: 0; translate: 0 14%; } }
+@keyframes pop { from { opacity: 0; scale: .7; } }
+@keyframes float { 50% { translate: 0 -.55rem; } }
+@keyframes breathe { from { opacity: .72; } to { opacity: 1; } }
+@keyframes drift { to { translate: -3rem 1.5rem; } }
+@keyframes drop { from { opacity: 0; translate: 0 -.75rem; } }
+@keyframes zoom { from { opacity: 0; scale: .94; } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes progress { from { scale: 0 1; } to { scale: 1 1; } }
