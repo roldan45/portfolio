@@ -44,7 +44,7 @@ document.addEventListener('click', (event) => {
   const link = event.target.closest('a[data-caption]');
   if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
   event.preventDefault();
-  const container = link.closest('article, .job-body, .education-grid');
+  const container = link.closest('.project, .job, #education');
   group = [...container.querySelectorAll('a[data-caption]')];
   stepButtons.forEach((button) => { button.hidden = group.length < 2; });
   show(group.indexOf(link));
