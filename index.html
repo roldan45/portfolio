@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Harold Jamisola, Odoo and full stack developer</title>
   <meta name="description" content="Harold Jamisola is a junior full stack developer building Odoo modules and Laravel applications. See projects, experience and contact details.">
-  <meta name="theme-color" content="#07120c">
+  <meta name="theme-color" content="#08090d">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Harold Jamisola, Odoo and full stack developer">
   <meta property="og:description" content="I build custom Odoo modules and Laravel applications. Projects, experience and contact details.">
@@ -13,46 +13,52 @@
   <meta property="og:image" content="https://roldan45.github.io/portfolio/assets/img/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/main.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="brand" href="#top">
-        <img src="assets/img/portrait.webp" width="40" height="40" alt="">
-        Harold Jamisola
-      </a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
+  <header class="site-header wrap">
+    <a class="brand" href="#top">Harold Jamisola</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#services">What I do</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="button" href="#contact">Contact me</a>
+    </nav>
   </header>
 
   <main id="main" tabindex="-1">
     <section class="hero" id="top">
       <div class="wrap hero-grid">
-        <div>
-          <p class="greeting">Hi, I’m</p>
-          <h1>Harold Delima Jamisola</h1>
-          <p class="role">Junior Full Stack Developer</p>
-          <p class="lead">Odoo developer and business analyst working on Odoo 18, 19 and 20 projects. I turn business requirements into ERP solutions, and build in-house applications with Laravel.</p>
+        <div class="hero-text">
+          <h1>Hi! I’m Harold Jamisola, building <strong>Odoo and Laravel systems.</strong></h1>
+          <p>Junior full stack developer and business analyst. I turn business requirements into ERP solutions that people can use every day.</p>
           <div class="actions">
-            <a class="button" href="#projects">See my projects</a>
-            <a class="button button-quiet" href="#contact">Contact me</a>
+            <a class="button" href="#contact">Let’s connect</a>
+            <a class="button button-quiet" href="#projects">See my work</a>
           </div>
         </div>
-        <img class="portrait" src="assets/img/portrait-large.webp" width="712" height="890" alt="Harold Jamisola in a dark suit and tie">
+        <div class="hero-figure">
+          <div class="orb"><img src="assets/img/portrait-cutout.webp" width="712" height="912" alt="Harold Jamisola in a dark suit and tie"></div>
+          <ul class="hero-facts">
+            <li class="glass"><strong>4</strong> Odoo versions used</li>
+            <li class="glass"><strong>10</strong> Odoo modules</li>
+            <li class="glass"><strong>4</strong> Projects to explore</li>
+            <li class="glass"><strong>BSCS</strong> Graduate, 2023</li>
+          </ul>
+        </div>
       </div>
-      <div class="wrap">
+    </section>
+
+    <section class="wrap stack" aria-label="Technologies I use">
+      <h2>Technologies I use</h2>
           <ul class="tech">
             <li><img src="assets/icons/odoo.svg" width="36" height="36" loading="lazy" alt="">Odoo</li>
             <li><img src="assets/icons/python.svg" width="36" height="36" loading="lazy" alt="">Python</li>
@@ -62,31 +68,207 @@
             <li><img src="assets/icons/postgresql.svg" width="36" height="36" loading="lazy" alt="">PostgreSQL</li>
             <li><img src="assets/icons/mysql.svg" width="36" height="36" loading="lazy" alt="">MySQL</li>
           </ul>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-head">
+        <h2>Recent projects</h2>
+        <p>From payroll attendance to career guidance. Select any screenshot to see it larger.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project" id="dtr">
+          <a class="project-image" href="assets/img/dtr-4.webp" data-caption="Payroll record view, by department">
+            <img src="assets/img/dtr-4.webp" width="1600" height="760" loading="lazy" alt="Odoo payroll period with a status card for each department">
+          </a>
+          <div class="glass project-text">
+            <p class="pill">Odoo 14</p>
+            <h3>DTR attendance system</h3>
+            <p>A daily time record system for Millennium Erectors Corporation. HR uses it to turn biometric logs into attendance reports for payroll.</p>
+            <ul class="ticks">
+              <li>Imported attendance data from a biometric system</li>
+              <li>Automated attendance summarization and reporting</li>
+              <li>Implemented a user-friendly form for managing leave requests</li>
+              <li>Generated detailed attendance reports for payroll and analysis</li>
+            </ul>
+            <ul class="shots" aria-label="DTR system screenshots">
+            <li>
+              <a href="assets/img/dtr-1.webp" data-caption="Odoo 14 menu: Employee, DTR Process and HR Forms">
+                <img src="assets/img/thumb/dtr-1.webp" width="480" height="229" loading="lazy" alt="Odoo home screen with app icons">
+                <span class="shot-caption">Odoo 14 menu: Employee, DTR Process and HR Forms</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/dtr-2.webp" data-caption="Employee dashboard: list and records of employees">
+                <img src="assets/img/thumb/dtr-2.webp" width="480" height="229" loading="lazy" alt="Odoo employee directory shown as cards">
+                <span class="shot-caption">Employee dashboard: list and records of employees</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/dtr-3.webp" data-caption="DTR process: attendance summary per payroll">
+                <img src="assets/img/thumb/dtr-3.webp" width="480" height="228" loading="lazy" alt="Payroll periods shown as cards">
+                <span class="shot-caption">DTR process: attendance summary per payroll</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/dtr-5.webp" data-caption="DTR summary: attendance totals per employee">
+                <img src="assets/img/thumb/dtr-5.webp" width="480" height="229" loading="lazy" alt="Attendance summary cards">
+                <span class="shot-caption">DTR summary: attendance totals per employee</span>
+              </a>
+            </li>
+          </ul>
+            <p class="links">
+                <a href="https://sola-rold.com/odoo_mod/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                <a href="https://github.com/roldan45/DTR-System-Odoo-14-" target="_blank" rel="noopener noreferrer">View code</a>
+                <a href="DTR%20Attendance%20System%20Manual%20for%20HR%20(modified).docx" download>Download manual</a>
+            </p>
+          </div>
+        </article>
+        <article class="project" id="thesis">
+          <a class="project-image" href="assets/img/thesis-home.webp" data-caption="Career course system dashboard">
+            <img src="assets/img/thesis-home.webp" width="1260" height="661" loading="lazy" alt="Career course assessment dashboard with a navigation sidebar">
+          </a>
+          <div class="glass project-text">
+            <p class="pill">Thesis, Bootstrap and MySQL</p>
+            <h3>Career course recommendation system</h3>
+            <p>A networked career guidance system. Students take an exam, and the system recommends suitable courses based on their personality type.</p>
+            <ul class="ticks">
+              <li>Uses the RIASEC model: Realistic, Investigative, Artistic, Social, Enterprising and Conventional</li>
+              <li>Gives administrators tables for questions, courses, users and results</li>
+              <li>Designed with a focus on data security and efficiency</li>
+            </ul>
+            <ul class="shots" aria-label="Career course system screenshots">
+            <li>
+              <a href="assets/img/thesis-landing.webp" data-caption="Home page">
+                <img src="assets/img/thumb/thesis-landing.webp" width="480" height="354" loading="lazy" alt="Welcome page inviting students to register for the exam">
+                <span class="shot-caption">Home page</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/thesis-login.webp" data-caption="Login page">
+                <img src="assets/img/thumb/thesis-login.webp" width="480" height="288" loading="lazy" alt="Login form titled Career Course Assessment">
+                <span class="shot-caption">Login page</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/thesis-questions.webp" data-caption="Question table">
+                <img src="assets/img/thumb/thesis-questions.webp" width="480" height="356" loading="lazy" alt="Admin table of interest questions">
+                <span class="shot-caption">Question table</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/thesis-courses.webp" data-caption="Course table">
+                <img src="assets/img/thumb/thesis-courses.webp" width="480" height="354" loading="lazy" alt="Admin table matching courses to RIASEC types">
+                <span class="shot-caption">Course table</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/img/thesis-results.webp" data-caption="Result table">
+                <img src="assets/img/thumb/thesis-results.webp" width="480" height="358" loading="lazy" alt="Admin table of recommended courses per student">
+                <span class="shot-caption">Result table</span>
+              </a>
+            </li>
+          </ul>
+            <p class="links">
+                <a href="https://sola-rold.com/course/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                <a href="https://github.com/roldan45/Career-Course-Recommendation-System-Thesis-" target="_blank" rel="noopener noreferrer">View code</a>
+            </p>
+          </div>
+        </article>
+        <article class="project" id="solarold">
+          <a class="project-image" href="assets/img/solarold.webp" data-caption="Solarold Engineering home page">
+            <img src="assets/img/solarold.webp" width="1600" height="825" loading="lazy" alt="Solarold Engineering home page with a welcome banner">
+          </a>
+          <div class="glass project-text">
+            <p class="pill">Website, in development</p>
+            <h3>Solarold Engineering</h3>
+            <p>A modern business website for buying and selling machines, with a custom admin panel for managing inventory, transactions and client interactions.</p>
+            <p class="links">
+                <a href="https://sola-rold.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                <a href="https://sola-rold.com/system/" target="_blank" rel="noopener noreferrer">Open admin panel</a>
+            </p>
+          </div>
+        </article>
+        <article class="project" id="solacode">
+          <a class="project-image" href="assets/img/solacode.webp" data-caption="SolaCode start screen">
+            <img src="assets/img/solacode.webp" width="896" height="730" loading="lazy" alt="SolaCode desktop app start screen">
+          </a>
+          <div class="glass project-text">
+            <p class="pill">Desktop app, in development</p>
+            <h3>SolaCode</h3>
+            <p>A cheat sheet for people who don’t want to scroll through tutorials. It works offline, using content from W3Schools. Learn fast, think less!</p>
+            <p class="links">
+                <a href="SolaCode%20App.zip" download>Download app (25 MB)</a>
+                <a href="solacode_no_ui.zip" download>Download without UI</a>
+                <a href="https://github.com/roldan45/solacode" target="_blank" rel="noopener noreferrer">View code</a>
+            </p>
+          </div>
+        </article>
       </div>
     </section>
 
+    <section class="section wrap" id="services">
+      <div class="section-head">
+        <h2>What I do</h2>
+        <p>I cover the work from the first requirements meeting to support after launch.</p>
+      </div>
+      <div class="services">
+        <article class="card service">
+          <svg viewBox="0 0 240 130" aria-hidden="true"><rect x="20" y="12" width="200" height="118" rx="8"/><path d="M20 34h200"/><circle cx="32" cy="23" r="3"/><circle cx="43" cy="23" r="3"/><circle cx="54" cy="23" r="3"/><rect x="40" y="50" width="44" height="28" rx="5"/><rect x="98" y="50" width="44" height="28" rx="5"/><rect x="156" y="50" width="44" height="28" rx="5"/><rect x="40" y="90" width="44" height="28" rx="5"/><path class="bright" d="M120 92v24M108 104h24"/><rect x="156" y="90" width="44" height="28" rx="5"/></svg>
+          <h3>Odoo development</h3>
+          <p>Custom modules, customization, API integrations and workflow automation on Odoo 18, 19 and 20.</p>
+        </article>
+        <article class="card service">
+          <svg viewBox="0 0 240 130" aria-hidden="true"><rect x="90" y="12" width="60" height="28" rx="6"/><path d="M120 40v18"/><path class="bright" d="m120 58 24 18-24 18-24-18z"/><path d="M96 76H52v18M144 76h44v18"/><rect x="22" y="94" width="60" height="28" rx="6"/><rect x="158" y="94" width="60" height="28" rx="6"/></svg>
+          <h3>Business analysis</h3>
+          <p>Requirements gathering and process analysis, working with stakeholders to improve operations.</p>
+        </article>
+        <article class="card service">
+          <svg viewBox="0 0 240 130" aria-hidden="true"><rect x="20" y="12" width="60" height="112" rx="7"/><rect x="90" y="12" width="60" height="112" rx="7"/><rect x="160" y="12" width="60" height="112" rx="7"/><path d="M30 26h26M100 26h26M170 26h26"/><rect x="28" y="38" width="44" height="22" rx="4"/><rect x="28" y="68" width="44" height="22" rx="4"/><rect class="bright" x="98" y="38" width="44" height="22" rx="4"/><rect x="168" y="38" width="44" height="22" rx="4"/><rect x="168" y="68" width="44" height="22" rx="4"/><rect x="168" y="98" width="44" height="18" rx="4"/></svg>
+          <h3>Laravel applications</h3>
+          <p>In-house project management and helpdesk ticketing systems, from new features to database optimization.</p>
+        </article>
+      </div>
+      <h3 class="process-title">How a project moves</h3>
+      <ol class="services process">
+        <li class="card"><span class="numeral" aria-hidden="true">01</span><h4>Gather and analyze</h4><p>Meet with the client, collect requirements and map the business process.</p></li>
+        <li class="card"><span class="numeral" aria-hidden="true">02</span><h4>Design and build</h4><p>Design the solution, then code the modules, features and integrations.</p></li>
+        <li class="card"><span class="numeral" aria-hidden="true">03</span><h4>Test, deploy and support</h4><p>Test the work, put it live, then troubleshoot and give technical support.</p></li>
+      </ol>
+    </section>
+
     <section class="section wrap" id="about">
-      <h2>About me</h2>
+      <div class="section-head">
+        <h2>About me</h2>
+        <p>A computer science graduate who specializes in Odoo and business applications.</p>
+      </div>
       <div class="about-grid">
-        <div class="prose">
-          <p>I am a junior full stack developer with a Bachelor of Science in Computer Science from AMA CLC, College of Sta. Maria. I have a strong foundation in software development, web technologies, database management and business application development.</p>
+        <div class="card profile">
+          <div class="profile-photo"><img src="assets/img/portrait-cutout.webp" width="712" height="912" loading="lazy" alt=""></div>
+          <p class="profile-name">Harold Delima Jamisola</p>
+          <p>Junior Full Stack Developer, Odoo Developer, Business Analyst and Odoo Support</p>
+          <ul class="social">
+            <li><a href="https://www.linkedin.com/in/haroldjamisola" target="_blank" rel="noopener noreferrer"><img src="assets/icons/linkedin.svg" width="20" height="20" alt="LinkedIn"></a></li>
+            <li><a href="https://github.com/roldan45" target="_blank" rel="noopener noreferrer"><img src="assets/icons/github.svg" width="20" height="20" alt="GitHub"></a></li>
+            <li><a href="mailto:haroldjamisola5@gmail.com"><img src="assets/icons/email.svg" width="22" height="22" alt="Email"></a></li>
+          </ul>
+          <a class="button" href="#contact">Let’s connect</a>
+        </div>
+        <div class="card bio">
+          <h3>Hi! I’m Harold,</h3>
+          <p>a junior full stack developer with a Bachelor of Science in Computer Science from AMA CLC, College of Sta. Maria. I have a strong foundation in software development, web technologies, database management and business application development.</p>
           <p>I work at Innovato Information Technology Solutions, where I specialize in Odoo development and business analysis. I have worked with Odoo 14, 18, 19 and 20. My responsibilities include requirements gathering, business process analysis, custom module development, system customization, API integrations, workflow automation and technical support.</p>
           <p>I also develop and maintain in-house Laravel applications for project management and helpdesk ticketing. I implement new features, integrate APIs, optimize databases, troubleshoot issues and improve application performance.</p>
           <p>I have experience with different business processes and ERP modules, including Sales, Purchase, Inventory, Accounting, CRM, Manufacturing and Human Resources.</p>
           <p>I am passionate about building practical software, improving business processes through technology, and expanding my knowledge of full stack development, ERP systems and application integration.</p>
         </div>
-        <dl class="facts">
-          <div><dt>Current role</dt><dd>Junior Full Stack Developer at Innovato</dd></div>
-          <div><dt>Main focus</dt><dd>Odoo development, business analysis and Odoo support</dd></div>
-          <div><dt>Odoo versions</dt><dd>14, 18, 19 and 20</dd></div>
-          <div><dt>Also builds with</dt><dd>Laravel, PHP, Python and JavaScript</dd></div>
-          <div><dt>Degree</dt><dd>BS Computer Science, 2023</dd></div>
-        </dl>
       </div>
     </section>
 
     <section class="section wrap" id="experience">
-      <h2>Experience</h2>
+      <div class="section-head">
+        <h2>Experience</h2>
+        <p>Development roles, internship and work I did while studying.</p>
+      </div>
       <ol class="jobs">
         <li class="job job-current">
           <div class="job-head">
@@ -251,145 +433,11 @@
       </ol>
     </section>
 
-    <section class="section wrap" id="projects">
-      <h2>Projects</h2>
-
-      <article class="project project-wide" id="dtr">
-        <a class="project-image" href="assets/img/dtr-4.webp" data-caption="Payroll record view, by department">
-          <img src="assets/img/dtr-4.webp" width="1600" height="760" loading="lazy" alt="Odoo payroll period with a status card for each department">
-        </a>
-        <div class="project-text">
-          <h3>DTR attendance system</h3>
-          <p>A daily time record system built in Odoo 14 for Millennium Erectors Corporation. HR uses it to turn biometric logs into attendance reports for payroll.</p>
-          <ul class="ticks">
-            <li>Imported attendance data from a biometric system</li>
-            <li>Automated attendance summarization and reporting</li>
-            <li>Implemented a user-friendly form for managing leave requests</li>
-            <li>Generated detailed attendance reports for payroll and analysis</li>
-          </ul>
-          <ul class="tags"><li>Odoo 14</li><li>Python</li><li>PostgreSQL</li></ul>
-          <p class="links">
-            <a href="https://sola-rold.com/odoo_mod/" target="_blank" rel="noopener noreferrer">Visit website</a>
-            <a href="https://github.com/roldan45/DTR-System-Odoo-14-" target="_blank" rel="noopener noreferrer">View code</a>
-            <a href="DTR%20Attendance%20System%20Manual%20for%20HR%20(modified).docx" download>Download manual</a>
-          </p>
-        </div>
-          <ul class="shots" aria-label="DTR system screenshots">
-            <li>
-              <a href="assets/img/dtr-1.webp" data-caption="Odoo 14 menu: Employee, DTR Process and HR Forms">
-                <img src="assets/img/thumb/dtr-1.webp" width="480" height="229" loading="lazy" alt="Odoo home screen with app icons">
-                <span class="shot-caption">Odoo 14 menu: Employee, DTR Process and HR Forms</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/dtr-2.webp" data-caption="Employee dashboard: list and records of employees">
-                <img src="assets/img/thumb/dtr-2.webp" width="480" height="229" loading="lazy" alt="Odoo employee directory shown as cards">
-                <span class="shot-caption">Employee dashboard: list and records of employees</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/dtr-3.webp" data-caption="DTR process: attendance summary per payroll">
-                <img src="assets/img/thumb/dtr-3.webp" width="480" height="228" loading="lazy" alt="Payroll periods shown as cards">
-                <span class="shot-caption">DTR process: attendance summary per payroll</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/dtr-5.webp" data-caption="DTR summary: attendance totals per employee">
-                <img src="assets/img/thumb/dtr-5.webp" width="480" height="229" loading="lazy" alt="Attendance summary cards">
-                <span class="shot-caption">DTR summary: attendance totals per employee</span>
-              </a>
-            </li>
-          </ul>
-      </article>
-
-      <article class="project project-wide" id="thesis">
-        <a class="project-image" href="assets/img/thesis-home.webp" data-caption="Career course system dashboard">
-          <img src="assets/img/thesis-home.webp" width="1260" height="661" loading="lazy" alt="Career course assessment dashboard with a navigation sidebar">
-        </a>
-        <div class="project-text">
-          <h3>Career course recommendation system</h3>
-          <p>My college thesis: a networked career guidance system. Students take an exam, and the system recommends suitable courses based on their personality type.</p>
-          <ul class="ticks">
-            <li>Uses the RIASEC model: Realistic, Investigative, Artistic, Social, Enterprising and Conventional</li>
-            <li>Gives administrators tables for questions, courses, users and results</li>
-            <li>Designed with a focus on data security and efficiency</li>
-          </ul>
-          <ul class="tags"><li>Bootstrap</li><li>MySQL</li></ul>
-          <p class="links">
-            <a href="https://sola-rold.com/course/" target="_blank" rel="noopener noreferrer">Visit website</a>
-            <a href="https://github.com/roldan45/Career-Course-Recommendation-System-Thesis-" target="_blank" rel="noopener noreferrer">View code</a>
-          </p>
-        </div>
-          <ul class="shots" aria-label="Career course system screenshots">
-            <li>
-              <a href="assets/img/thesis-landing.webp" data-caption="Home page">
-                <img src="assets/img/thumb/thesis-landing.webp" width="480" height="354" loading="lazy" alt="Welcome page inviting students to register for the exam">
-                <span class="shot-caption">Home page</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/thesis-login.webp" data-caption="Login page">
-                <img src="assets/img/thumb/thesis-login.webp" width="480" height="288" loading="lazy" alt="Login form titled Career Course Assessment">
-                <span class="shot-caption">Login page</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/thesis-questions.webp" data-caption="Question table">
-                <img src="assets/img/thumb/thesis-questions.webp" width="480" height="356" loading="lazy" alt="Admin table of interest questions">
-                <span class="shot-caption">Question table</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/thesis-courses.webp" data-caption="Course table">
-                <img src="assets/img/thumb/thesis-courses.webp" width="480" height="354" loading="lazy" alt="Admin table matching courses to RIASEC types">
-                <span class="shot-caption">Course table</span>
-              </a>
-            </li>
-            <li>
-              <a href="assets/img/thesis-results.webp" data-caption="Result table">
-                <img src="assets/img/thumb/thesis-results.webp" width="480" height="358" loading="lazy" alt="Admin table of recommended courses per student">
-                <span class="shot-caption">Result table</span>
-              </a>
-            </li>
-          </ul>
-      </article>
-
-      <div class="project-pair">
-        <article class="project">
-          <a class="project-image" href="assets/img/solarold.webp" data-caption="Solarold Engineering home page">
-            <img src="assets/img/solarold.webp" width="1600" height="825" loading="lazy" alt="Solarold Engineering home page with a welcome banner">
-          </a>
-          <div class="project-text">
-            <h3>Solarold Engineering website</h3>
-            <p>A modern business website for buying and selling machines, with a custom admin panel for managing inventory, transactions and client interactions.</p>
-            <ul class="tags"><li>In development</li><li>Admin panel</li></ul>
-            <p class="links">
-              <a href="https://sola-rold.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
-              <a href="https://sola-rold.com/system/" target="_blank" rel="noopener noreferrer">Open admin panel</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="project">
-          <a class="project-image" href="assets/img/solacode.webp" data-caption="SolaCode start screen">
-            <img src="assets/img/solacode.webp" width="896" height="730" loading="lazy" alt="SolaCode desktop app start screen">
-          </a>
-          <div class="project-text">
-            <h3>SolaCode</h3>
-            <p>A desktop cheat sheet for people who don’t want to scroll through tutorials. It works offline, using content from W3Schools. Learn fast, think less!</p>
-            <ul class="tags"><li>In development</li><li>Python</li><li>Works offline</li></ul>
-            <p class="links">
-              <a href="SolaCode%20App.zip" download>Download app (25 MB)</a>
-              <a href="solacode_no_ui.zip" download>Download without UI</a>
-              <a href="https://github.com/roldan45/solacode" target="_blank" rel="noopener noreferrer">View code</a>
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="section wrap" id="skills">
-      <h2>Skills</h2>
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p>The tools and modules I use to build, connect and support business systems.</p>
+      </div>
       <div class="skills-grid">
         <div class="panel panel-odoo">
           <div>
@@ -433,7 +481,10 @@
     </section>
 
     <section class="section wrap" id="education">
-      <h2>Education and certificates</h2>
+      <div class="section-head">
+        <h2>Education and certificates</h2>
+        <p>My degree, thesis and the certificates I earned along the way.</p>
+      </div>
       <div class="education-grid">
         <a class="grad-photo" href="assets/img/graduation.webp" data-caption="Graduation, 2023">
           <img src="assets/img/graduation.webp" width="900" height="1187" loading="lazy" alt="Harold smiling in a graduation gown">
@@ -484,13 +535,11 @@
     </section>
 
     <section class="section wrap" id="contact">
-      <div class="contact">
-        <div>
-          <h2>Let’s connect</h2>
-          <p>Looking for an Odoo or full stack developer? Send me an email and tell me about the role or project.</p>
-          <a class="button" href="mailto:haroldjamisola5@gmail.com">Send email</a>
-        </div>
-        <dl class="facts">
+      <div class="banner">
+        <h2>Need an Odoo or full stack developer? <span>Let’s talk.</span></h2>
+        <p>Send me an email about the role or project you have in mind.</p>
+        <a class="button" href="mailto:haroldjamisola5@gmail.com">Send email</a>
+        <dl>
           <div><dt>Email</dt><dd><a href="mailto:haroldjamisola5@gmail.com">haroldjamisola5@gmail.com</a></dd></div>
           <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/haroldjamisola" target="_blank" rel="noopener noreferrer">linkedin.com/in/haroldjamisola</a></dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/roldan45" target="_blank" rel="noopener noreferrer">github.com/roldan45</a></dd></div>
@@ -499,6 +548,17 @@
       </div>
     </section>
   </main>
+
+  <footer class="footer">
+    <p class="footer-name" aria-hidden="true">Harold Jamisola</p>
+    <nav aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </footer>
 
   <dialog class="viewer" aria-label="Image viewer">
     <div class="viewer-stage"></div>
