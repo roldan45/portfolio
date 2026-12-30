@@ -22,7 +22,7 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-// Image and clip viewer. Without JavaScript, the links open the files directly.
+// Image viewer. Without JavaScript, the links open the files directly.
 const viewer = document.querySelector('.viewer');
 const stage = viewer.querySelector('.viewer-stage');
 const caption = viewer.querySelector('.viewer-caption');
@@ -33,16 +33,8 @@ let index = 0;
 function show(newIndex) {
   index = (newIndex + group.length) % group.length;
   const link = group[index];
-  const isVideo = link.pathname.endsWith('.mp4');
-  const media = document.createElement(isVideo ? 'video' : 'img');
-  if (isVideo) {
-    media.controls = true;
-    media.autoplay = true;
-    media.muted = true;
-    media.playsInline = true;
-  } else {
-    media.alt = link.querySelector('img').alt;
-  }
+  const media = document.createElement('img');
+  media.alt = link.querySelector('img').alt;
   media.src = link.href;
   stage.replaceChildren(media);
   caption.textContent = link.dataset.caption;
@@ -65,7 +57,7 @@ viewer.addEventListener('click', (event) => {
   if (event.target === viewer || event.target.closest('[data-close]')) viewer.close();
 });
 viewer.addEventListener('keydown', (event) => {
-  if (event.target.closest('video') || group.length < 2) return;
+  if (group.length < 2) return;
   if (event.key === 'ArrowLeft') show(index - 1);
   if (event.key === 'ArrowRight') show(index + 1);
 });

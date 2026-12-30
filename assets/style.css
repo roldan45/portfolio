@@ -7,7 +7,7 @@
 }
 
 :root {
-  --enamel: #0f4a30;      /* machine paint */
+  --enamel: #0f4a30;
   --enamel-deep: #0a3522;
   --wire-green: #1b8a4b;
   --wire-yellow: #f7c62f;
@@ -29,7 +29,7 @@ body {
   font: 400 1.0625rem/1.6 "Archivo", "Segoe UI", sans-serif;
 }
 
-img, video { display: block; max-width: 100%; height: auto; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: #136c3a; text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid #1c6fd1; outline-offset: 3px; }
@@ -76,8 +76,8 @@ h3 { font-size: 1.375rem; font-weight: 650; line-height: 1.25; }
 .hero-text p { margin-top: 1.5rem; max-width: 34rem; font-size: 1.1875rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
 .sheets { display: grid; grid-template-columns: repeat(12, 1fr); }
-.sheet-drawn { grid-area: 1 / 1 / 2 / 9; width: 100%; }
-.sheet-digital { grid-area: 2 / 3 / 3 / 13; width: 100%; margin-top: -22%; border: 6px solid #fff; background: #fff; }
+.sheet-back { grid-area: 1 / 1 / 2 / 10; width: 100%; }
+.sheet-front { grid-area: 2 / 3 / 3 / 13; width: 100%; margin-top: -32%; border: 8px solid var(--enamel); }
 .sheets figcaption { grid-column: 3 / 13; margin-top: .9rem; font-size: .9375rem; line-height: 1.5; color: #d3e6da; }
 
 /* Screenshots that open in the viewer */
@@ -86,7 +86,6 @@ h3 { font-size: 1.375rem; font-weight: 650; line-height: 1.25; }
 .shots img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--line); background: #fff; }
 .shots a:hover .shot-caption { text-decoration: underline; }
 .shot-caption { display: block; margin-top: .5rem; font-size: .9375rem; line-height: 1.4; }
-.play { position: absolute; top: .5rem; left: .5rem; padding: .1rem .5rem; background: var(--wire-yellow); color: var(--ink); font-size: .8125rem; font-weight: 650; }
 
 .plain-list li { position: relative; padding-left: 1.25rem; }
 .plain-list li + li { margin-top: .5rem; }
@@ -137,7 +136,7 @@ h3 { font-size: 1.375rem; font-weight: 650; line-height: 1.25; }
 .viewer { width: min(100vw - 2rem, 72rem); max-width: none; max-height: calc(100dvh - 2rem); padding: 0; border: 0; background: var(--enamel-deep); color: #fff; }
 .viewer::backdrop { background: rgb(6 26 16 / .85); }
 .viewer-stage { display: grid; place-items: center; }
-.viewer-stage img, .viewer-stage video { width: auto; max-height: calc(100dvh - 9rem); }
+.viewer-stage img { width: auto; max-height: calc(100dvh - 9rem); }
 .viewer-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding: .9rem 1.25rem; }
 .viewer-controls { display: flex; gap: .5rem; }
 .viewer button, .menu-button { padding: .55rem .9rem; border: 1px solid #8db8a1; border-radius: 4px; background: transparent; color: #fff; font: inherit; cursor: pointer; }
